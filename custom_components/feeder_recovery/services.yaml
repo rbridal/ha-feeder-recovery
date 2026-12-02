@@ -1,0 +1,28 @@
+check:
+  name: Check feeder IPs
+  description: Scan the LAN for Petbank feeder device IDs and update tuya_local hosts if they changed.
+  fields:
+    feeder:
+      name: Feeder
+      description: Feeder number (1-4). Omit to check all discovered feeders.
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 4
+          step: 1
+          mode: box
+    dry_run:
+      name: Dry run
+      description: Scan and report only. Do not update or reload any config entry.
+      required: false
+      default: false
+      selector:
+        boolean:
+    force:
+      name: Force
+      description: Ignore the 15-minute rate limit and rewrite the host even if it is unchanged.
+      required: false
+      default: false
+      selector:
+        boolean:

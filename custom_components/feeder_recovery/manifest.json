@@ -1,0 +1,16 @@
+{
+  "domain": "feeder_recovery",
+  "name": "Fish Feeder Recovery",
+  "codeowners": [
+    "@rbridal"
+  ],
+  "config_flow": false,
+  "documentation": "https://github.com/rbridal/ha-feeder-recovery",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/rbridal/ha-feeder-recovery/issues",
+  "requirements": [
+    "tinytuya==1.21.1"
+  ],
+  "version": "0.1.0"
+}
