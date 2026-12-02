@@ -64,3 +64,6 @@ custom_components/feeder_recovery/*.zip
 
 # Local workspace leftovers (never publish)
 ha-config/
+
+# Keep the sanitized example (the rule above ignores any configuration.yaml)
+!examples/configuration.yaml

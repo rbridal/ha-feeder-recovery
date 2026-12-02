@@ -1,0 +1,13 @@
+# Example Home Assistant snippet for feeder_recovery.
+# Copy the last line into configuration.yaml. No package secrets are required.
+# BotReact (used by the companion automations) keeps its token in secrets.yaml.
+
+# feeder_recovery itself has no token or host list; it discovers tuya_local
+# entries titled "Feeder N" and updates their host when the LAN IP changes.
+feeder_recovery:
+
+# Companion alerts (already used on home-ha). Token stays in secrets.yaml.
+# botreact:
+#   token: !secret botreact_intake_token
+#   default_owner_hint: casa-rob
+#   route_key_prefix: home-ha
